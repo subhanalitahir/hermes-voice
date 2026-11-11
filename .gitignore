@@ -1,8 +1,6 @@
 # secrets
 secrets/
 *.key
-.env
-.env.*
 ha_token
 ha_admin_password
 hermes_api_key
@@ -25,3 +23,5 @@ wakeword/.venv/
 
 # release files (tools/build_release.sh)
 dist/
+config.bat
+node_modules

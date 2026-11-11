@@ -134,6 +134,8 @@ def main(argv: list[str] | None = None) -> None:
         logging.basicConfig(level=logging.INFO, format="%(asctime)s %(levelname)s %(message)s")
         from .service import Service
 
+import utils.transport
+import utils.session
         Service(cfg).serve()
     elif cmd == "status":
         _print(_api(cfg, "/status"), raw or bool(rest and rest[0] == "-v"))
